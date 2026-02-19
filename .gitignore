@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+*.pt
+*.db
+snapshots/
+tests/videos/
+tests/outputs/
